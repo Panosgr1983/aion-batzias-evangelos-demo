@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:hsl(217 22% 12%);--paper:hsl(34 40% 97%);--accent:hsl(215 46% 34%);--accent2:hsl(37 54% 48%);--soft:hsl(215 26% 94%);--line:color-mix(in srgb,var(--ink) 12%,transparent);--r:999px}
+:root{--ink:hsl(242.66666666666663 16% 10%);--paper:hsl(34 40% 97%);--accent:hsl(341 40% 41%);--accent2:hsl(271 53% 46%);--soft:hsl(237.75 18% 95%);--line:color-mix(in srgb,var(--ink) 12%,transparent);--r:999px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:"Inter",system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
 .w{max-width:1152px;margin:0 auto;padding:0 24px}
@@ -202,6 +202,12 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
 .people-grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .people-grid figure:hover img{transform:scale(1.04)}
 @media(max-width:900px){.clinic-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}.clinic-grid .cl0{grid-column:span 2;grid-row:span 1}.people-grid{grid-template-columns:1fr}}
+/* philosophy */
+.phil{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.ph{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.ph b{display:block;font-family:var(--font-d),serif;font-size:1.6rem;color:color-mix(in srgb,var(--accent) 45%,transparent);margin-bottom:10px}
+.ph h3{font-size:1.02rem;margin-bottom:8px}
+.ph p{font-size:.9rem;color:color-mix(in srgb,var(--ink) 70%,transparent)}
 /* gallery */
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));grid-auto-rows:180px;gap:12px}
 .gal figure{margin:0;border-radius:var(--r);overflow:hidden;position:relative}
@@ -233,27 +239,27 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
 
 <section class="hero"><div><div class="slides">
       <div class="slide on" data-i="0">
-        <div class="k">Ορθοπεδικός</div>
-        <h1>Φροντίδα με<br>σαφή βήματα.</h1>
-        <p>Εξέταση, ενημέρωση και παρακολούθηση, με χρόνο για κάθε ερώτηση.</p>
+        <div class="k">Ορθοπεδική</div>
+        <h1>Πίσω στην<br>κίνηση.</h1>
+        <p>Διάγνωση και αντιμετώπιση παθήσεων των οστών, των αρθρώσεων και των μυών.</p>
         <div class="btns" style="margin-top:8px">
           <a class="b1" href="tel:2102911122">Καλέστε τώρα</a>
           <a class="b2" href="#rantevou">Ραντεβού</a>
         </div>
       </div>
       <div class="slide" data-i="1">
-        <div class="k">Πρόληψη</div>
-        <h1>Έλεγχος πριν<br>γίνει πρόβλημα.</h1>
-        <p>Τακτικός έλεγχος και έγκαιρη αντιμετώπιση μικρών ευρημάτων.</p>
+        <div class="k">Αποκατάσταση</div>
+        <h1>Σταδιακή<br>επιστροφή.</h1>
+        <p>Συνδυασμός συντηρητικής θεραπείας και φυσικοθεραπείας όπου ενδείκνυται.</p>
         <div class="btns" style="margin-top:8px">
           <a class="b1" href="tel:2102911122">Καλέστε τώρα</a>
           <a class="b2" href="#rantevou">Ραντεβού</a>
         </div>
       </div>
       <div class="slide" data-i="2">
-        <div class="k">Συνέχεια</div>
-        <h1>Παρακολούθηση<br>που κρατά.</h1>
-        <p>Επανέλεγχος σε προγραμματισμένο χρόνο, όχι μία επίσκεψη και τέλος.</p>
+        <div class="k">Παρακολούθηση</div>
+        <h1>Λειτουργικότητα<br>που κρατά.</h1>
+        <p>Επανέλεγχος και προσαρμογή του πλάνου ανάλογα με την πορεία.</p>
         <div class="btns" style="margin-top:8px">
           <a class="b1" href="tel:2102911122">Καλέστε τώρα</a>
           <a class="b2" href="#rantevou">Ραντεβού</a>
@@ -278,7 +284,7 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
   </div>
 </div></section>
 
-<section><div class="w bio"><div><div class="k">Ο ιατρός</div><h2 style="margin-bottom:20px">Βιογραφικό</h2><p style="color:color-mix(in srgb,var(--ink) 78%,transparent)">ΜΠΑΤΖΙΑΣ ΕΥΑΓΓΕΛΟΣ — Ορθοπεδικός, Τρικούπη 1. Η επικοινωνία γίνεται τηλεφωνικά ή από τη φόρμα, με σαφή ενημέρωση για τα επόμενα βήματα.</p><div class="tl-v"><div class="it"><b>Σπουδές</b><small>Ιατρική Σχολή</small></div><div class="it"><b>Ειδίκευση</b><small>Εκπαίδευση στην ειδικότητα</small></div><div class="it"><b>Σήμερα</b><small>Συνεχής κλινική πράξη</small></div></div></div><div class="bio-img"><img src="img/space-ai.png" alt=""></div></div></section>
+<section><div class="w bio"><div><div class="k">Ο ιατρός</div><h2 style="margin-bottom:20px">Βιογραφικό</h2><p style="color:color-mix(in srgb,var(--ink) 78%,transparent)">ΜΠΑΤΖΙΑΣ ΕΥΑΓΓΕΛΟΣ — Ορθοπεδικός. Η επικοινωνία γίνεται τηλεφωνικά ή από τη φόρμα, με σαφή ενημέρωση για τα επόμενα βήματα.</p><div class="tl-v"><div class="it"><b>Σπουδές</b><small>Ιατρική Σχολή</small></div><div class="it"><b>Ειδίκευση</b><small>Εκπαίδευση στην ειδικότητα</small></div><div class="it"><b>Σήμερα</b><small>Συνεχής κλινική πράξη</small></div></div></div><div class="bio-img"><img src="img/space-ai.png" alt=""></div></div></section>
 
 <section><div class="w">
   <div class="k">Ο γιατρός</div>
@@ -296,13 +302,15 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
   </div>
 </div></section>
 
-<section><div class="w">
-  <div class="k">Εμπειρία ασθενών</div>
-  <h2>Τι λένε όσοι μας επισκέφθηκαν</h2>
-  <div class="quotes">
-<figure><blockquote>«Σαφής ενημέρωση για κάθε βήμα της διαδικασίας.»</blockquote><figcaption>Ε. Ρ.</figcaption></figure><figure><blockquote>«Τήρησε ακριβώς την ώρα του ραντεβού.»</blockquote><figcaption>Δ. Μ.</figcaption></figure><figure><blockquote>«Άκουσε τις απορίες μου πριν προτείνει οτιδήποτε.»</blockquote><figcaption>Α. Μ.</figcaption></figure>
+<section class="alt"><div class="w">
+  <div class="k">Η φιλοσοφία μας</div>
+  <h2>Πώς δουλεύουμε</h2>
+  <div class="phil">
+    <div class="ph"><b>01</b><h3>Ακούμε πρώτα</h3><p>Η επίσκεψη ξεκινά με το ιστορικό και τις δικές σας προτεραιότητες.</p></div>
+    <div class="ph"><b>02</b><h3>Εξηγούμε καθαρά</h3><p>Κάθε εύρημα και κάθε επιλογή εξηγείται με απλά λόγια, χωρίς βιασύνη.</p></div>
+    <div class="ph"><b>03</b><h3>Σχεδιάζουμε μαζί</h3><p>Το πλάνο προσαρμόζεται σε εσάς — όχι το αντίθετο.</p></div>
+    <div class="ph"><b>04</b><h3>Μένουμε δίπλα</h3><p>Επανέλεγχος σε προγραμματισμένο χρόνο με σαφείς οδηγίες.</p></div>
   </div>
-  <p style="font-size:.75rem;color:color-mix(in srgb,var(--ink) 50%,transparent);margin-top:20px">Ενδεικτικό περιεχόμενο.</p>
 </div></section>
 
 <section class="alt"><div class="w">

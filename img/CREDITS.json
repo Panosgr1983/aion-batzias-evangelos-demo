@@ -1,0 +1,114 @@
+[
+ {
+  "slot": "hero-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-tPxS-1IPZAo.jpg",
+  "credit": "Photo by Usman Yousaf on Unsplash",
+  "alt": "man in purple dress shirt wearing black framed eyeglasses"
+ },
+ {
+  "slot": "people-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-SakqLf78KVo.jpg",
+  "credit": "Photo by Usman Yousaf on Unsplash",
+  "alt": "man in white dress shirt wearing black framed eyeglasses"
+ },
+ {
+  "slot": "people-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-pTrhfmj2jDA.jpg",
+  "credit": "Photo by Usman Yousaf on Unsplash",
+  "alt": "man in white dress shirt wearing black framed eyeglasses"
+ },
+ {
+  "slot": "svc-1",
+  "source": "pool",
+  "rel": "health/health-p01.jpg",
+  "credit": "Unsplash pool",
+  "alt": "doctor consultation"
+ },
+ {
+  "slot": "hero-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-Kru-gp6dgS0.jpg",
+  "credit": "Photo by Bermix Studio on Unsplash",
+  "alt": "a woman in a white lab coat sitting on a couch with a little girl"
+ },
+ {
+  "slot": "hero-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-E0xu1n9yiPk.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor comforting patient with a hand on arm"
+ },
+ {
+  "slot": "bio",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-X4Hypm5HBfA.jpg",
+  "credit": "Photo by Mufid Majnun on Unsplash",
+  "alt": "person in pink long sleeve shirt holding white samsung android smartphone"
+ },
+ {
+  "slot": "svc-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-X_tBkG0U9yM.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor shows patient brain scans on tablet"
+ },
+ {
+  "slot": "svc-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-mzo3W5-39S0.jpg",
+  "credit": "Photo by Olena Kholina on Unsplash",
+  "alt": "Close-up of electronic music equipment with wires"
+ },
+ {
+  "slot": "people-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-6jpjF_eDvZU.jpg",
+  "credit": "Photo by National Cancer Institute on Unsplash",
+  "alt": "man in blue crew neck t-shirt holding white printer paper"
+ },
+ {
+  "slot": "gallery-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-iKCuym5Kt5o.jpg",
+  "credit": "Photo by Ortopediatri Çocuk Ortopedi Akademisi on Unsplash",
+  "alt": "a woman is giving a boy a high five"
+ },
+ {
+  "slot": "gallery-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-K7Qh7RFtUuo.jpg",
+  "credit": "Photo by Brian Wangenheim on Unsplash",
+  "alt": "Medical diagnostic tools mounted on a wall"
+ },
+ {
+  "slot": "gallery-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-hLxFKjTtv9M.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor consults with elderly man and child"
+ },
+ {
+  "slot": "detail-1",
+  "source": "pool",
+  "rel": "health/health-p07.jpg",
+  "credit": "Unsplash pool",
+  "alt": "κλινική συνάντηση"
+ },
+ {
+  "slot": "detail-2",
+  "source": "pool",
+  "rel": "health/health-p09.jpg",
+  "credit": "Unsplash pool",
+  "alt": "κλινική συνάντηση"
+ },
+ {
+  "slot": "contact",
+  "source": "pool",
+  "rel": "health/health-p10.jpg",
+  "credit": "Unsplash pool",
+  "alt": "doctor consultation"
+ }
+]
